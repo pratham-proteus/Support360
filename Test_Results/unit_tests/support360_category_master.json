@@ -1,0 +1,142 @@
+{
+  "report": {
+    "ok": true,
+    "summary": "PASS",
+    "project": "Support360",
+    "obj_name": "support360_category_master",
+    "passed": 12,
+    "failed": 0,
+    "steps": [
+      {
+        "name": "deploy schema",
+        "status": "PASS",
+        "issue": null,
+        "detail": "schema=twasta",
+        "check": "record"
+      },
+      {
+        "name": "add record",
+        "status": "PASS",
+        "issue": null,
+        "detail": "txn_id=08",
+        "check": "record"
+      },
+      {
+        "name": "list records",
+        "status": "PASS",
+        "issue": null,
+        "detail": "8 row(s)",
+        "check": "record"
+      },
+      {
+        "name": "load record",
+        "status": "PASS",
+        "issue": null,
+        "detail": null,
+        "check": "record"
+      },
+      {
+        "name": "edit record",
+        "status": "PASS",
+        "issue": null,
+        "detail": "changed description",
+        "check": "record"
+      },
+      {
+        "name": "delete record",
+        "status": "PASS",
+        "issue": null,
+        "detail": "deleted=1",
+        "check": "record"
+      },
+      {
+        "name": "action 'Deactivate': add a record it accepts",
+        "status": "PASS",
+        "issue": null,
+        "detail": "txn_id=08",
+        "check": "action:Deactivate"
+      },
+      {
+        "name": "action 'Deactivate': run",
+        "status": "PASS",
+        "issue": null,
+        "detail": null,
+        "check": "action:Deactivate"
+      },
+      {
+        "name": "action 'Deactivate': keep the test record",
+        "status": "PASS",
+        "issue": null,
+        "detail": "kept 08 as test data — the button may have written records that point at it; clean it under Testing → Test data",
+        "check": "action:Deactivate"
+      },
+      {
+        "name": "action 'Activate': add a record it accepts",
+        "status": "PASS",
+        "issue": null,
+        "detail": "txn_id=09 · is_active=N",
+        "check": "action:Activate"
+      },
+      {
+        "name": "action 'Activate': run",
+        "status": "PASS",
+        "issue": null,
+        "detail": null,
+        "check": "action:Activate"
+      },
+      {
+        "name": "action 'Activate': keep the test record",
+        "status": "PASS",
+        "issue": null,
+        "detail": "kept 09 as test data — the button may have written records that point at it; clean it under Testing → Test data",
+        "check": "action:Activate"
+      }
+    ],
+    "checks": [
+      {
+        "id": "record",
+        "kind": "record",
+        "name": "",
+        "label": "Add, list, open, edit and delete a record",
+        "steps": 6,
+        "status": "passed",
+        "first_failure": null
+      },
+      {
+        "id": "action:Deactivate",
+        "kind": "action",
+        "name": "Deactivate",
+        "label": "Action 'Deactivate'",
+        "steps": 3,
+        "status": "passed",
+        "first_failure": null
+      },
+      {
+        "id": "action:Activate",
+        "kind": "action",
+        "name": "Activate",
+        "label": "Action 'Activate'",
+        "steps": 3,
+        "status": "passed",
+        "first_failure": null
+      }
+    ],
+    "first_failure": null,
+    "emitted_events": [],
+    "kept_records": [
+      {
+        "obj": "support360_category_master",
+        "txn_id": "08",
+        "check": "action:Deactivate"
+      },
+      {
+        "obj": "support360_category_master",
+        "txn_id": "09",
+        "check": "action:Activate"
+      }
+    ]
+  },
+  "at": "2026-11-18T06:06:45+00:00",
+  "by": "pratham.dukhande@proteustech.in",
+  "via": "Ask-AI"
+}

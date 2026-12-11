@@ -1,6 +1,7 @@
 {
   "version": 2,
-  "id": "0b17d09e-a1c9-441f-a584-23a9ab251cae",
+  "id": "0c245745-bac1-4842-8cc8-633405d40775",
+  "user_id": "60f25627-06b2-433d-8aec-656b3a45f6fc",
   "project": "Support360",
   "description": "Build a **General Help Desk application for enterprises**.\n\nThe system should have 3 roles: **Employee, Support Agent, and Admin**.\n\n\nCore features:\n\n* Employees can create support tickets with **title, description, category, priority, and attachment**.\n* Support Agents can **view, assign, update, comment on, and resolve tickets**.\n* Ticket status should follow: **Open \u2192 Assigned \u2192 In Progress \u2192 Resolved \u2192 Closed**.\n* Employees can view their tickets and track status.\n* Admin can manage **users, categories, priorities, and tickets**.\n* Provide **search, filtering, and dashboards** showing ticket count by status and priority.\n* Add proper **mandatory-field validation, error messages, and success messages**.\n* Store all ticket changes in an **activity/history log**.\n* Create a clean, simple, enterprise-style UI.\n\nMake the application fully functional with working **frontend, backend, database, authentication, validations, and workflows**.\n\n=== CONFIRMED SCOPE AND COMPLEXITY (user-approved \u2014 this OVERRIDES any conflicting inference from the brief) ===\n* Which functional areas should the Help Desk cover?\n  - Include: Ticket Creation & My Tickets; Agent Ticket Desk; Status Workflow & Rules; Admin Setup (Categories & Priorities); Search, Filters & Dashboards; Activity & History Log\n  - EXCLUDE (explicitly declined by the user \u2014 do NOT specify these): Email Notifications; Response Time Targets (SLA); Knowledge Base & Canned Replies\n* How complete should this first version be?\n  - Include: Standard\n* What should each role see when they log in?\n  - Include: Employee: my open tickets; Agent: my queue and workload; Admin: overall ticket health\n  - EXCLUDE (explicitly declined by the user \u2014 do NOT specify these): Agent performance comparison\n* How should a ticket move from Resolved to Closed?\n  - Include: Employee confirms\n* How should file attachments work on tickets?\n  - Include: Multiple files, any time\nWrite the specification to cover EXACTLY this confirmed scope at the confirmed complexity level: include every confirmed item, honour every added point, and do not add functional areas, activities or enterprise features beyond it.",
   "active_plan_id": "7703dc8a-ed4f-4a86-8c1b-6cbac3c560d2",
@@ -12245,7 +12246,7 @@
       "phases": [],
       "profile_id": null,
       "created_at": 1793782435.2955127,
-      "updated_at": 1794912154.1883235,
+      "updated_at": 1796903212.1497467,
       "depends_on": [],
       "dependency_spec": null,
       "run_scope": null
@@ -12470,6 +12471,206 @@
       "profile_id": null,
       "created_at": 1794912158.3489535,
       "updated_at": 1794912158.3489542,
+      "depends_on": [],
+      "dependency_spec": null,
+      "run_scope": null
+    },
+    {
+      "id": "50f51127-5163-4f43-bba3-ca4fa487af3e",
+      "title": "Change",
+      "kind": "change",
+      "status": "completed",
+      "description": "Fix it \u2014 apply the recommended fix from your investigation above.",
+      "todos": [
+        {
+          "id": "change_turn",
+          "step": "change",
+          "label": "Fix it \u2014 apply the recommended fix from your investigation above.",
+          "status": "completed",
+          "error": null,
+          "obj_name": null,
+          "obj_type": null,
+          "phase_id": null,
+          "started_at": 1794981988.6465364,
+          "completed_at": 1794982019.356699
+        }
+      ],
+      "phases": [],
+      "profile_id": null,
+      "created_at": 1794981988.646528,
+      "updated_at": 1794981988.6465287,
+      "depends_on": [],
+      "dependency_spec": null,
+      "run_scope": null
+    },
+    {
+      "id": "f79cc667-5541-4fdd-9833-8808b1393299",
+      "title": "Change",
+      "kind": "change",
+      "status": "completed",
+      "description": "i want two transaction screens inside 'Ticket Management' folder as \"Create Ticket\" and \"Ticket Queue \"",
+      "todos": [
+        {
+          "id": "change_turn",
+          "step": "change",
+          "label": "i want two transaction screens inside 'Ticket Management' folder as \"Create Ticket\" and \"Ticket Queue \"",
+          "status": "completed",
+          "error": null,
+          "obj_name": null,
+          "obj_type": null,
+          "phase_id": null,
+          "started_at": 1796639295.8749838,
+          "completed_at": 1796639319.7735412
+        }
+      ],
+      "phases": [],
+      "profile_id": null,
+      "created_at": 1796639295.874977,
+      "updated_at": 1796639295.8749776,
+      "depends_on": [],
+      "dependency_spec": null,
+      "run_scope": null
+    },
+    {
+      "id": "b3fedba0-1e1a-48cc-8155-38373c308598",
+      "title": "Change",
+      "kind": "change",
+      "status": "completed",
+      "description": "[The user currently has the \"Create Ticket\" screen open (object support360_create_ticket, type T). Resolve \"this\", \"this form/page/screen\", or \"here\" to this object unless they name a different one.]\n\nAdd one more option in the dropdown of 'Priority Name' in \"Create Ticket\" transaction as 'Medium'.",
+      "todos": [
+        {
+          "id": "change_turn",
+          "step": "change",
+          "label": "Add one more option in the dropdown of 'Priority Name' in \"Create Ticket\" transaction as 'Medium'.",
+          "status": "completed",
+          "error": null,
+          "obj_name": null,
+          "obj_type": null,
+          "phase_id": null,
+          "started_at": 1796747373.6742506,
+          "completed_at": 1796747411.3564544
+        }
+      ],
+      "phases": [],
+      "profile_id": null,
+      "created_at": 1796747373.6742465,
+      "updated_at": 1796747373.6742475,
+      "depends_on": [],
+      "dependency_spec": null,
+      "run_scope": null
+    },
+    {
+      "id": "d94d1a40-89f8-4b13-9cc1-964d00220811",
+      "title": "Change",
+      "kind": "change",
+      "status": "completed",
+      "description": "Can you fetch data from the excel template and add it in the rows of the transactions ?",
+      "todos": [
+        {
+          "id": "change_turn",
+          "step": "change",
+          "label": "Can you fetch data from the excel template and add it in the rows of the transactions ?",
+          "status": "error",
+          "error": "Need the name of the target transaction.",
+          "obj_name": null,
+          "obj_type": null,
+          "phase_id": null,
+          "started_at": 1796902856.940373,
+          "completed_at": 1796902902.1711848
+        }
+      ],
+      "phases": [],
+      "profile_id": null,
+      "created_at": 1796902856.9403675,
+      "updated_at": 1796902856.940368,
+      "depends_on": [],
+      "dependency_spec": null,
+      "run_scope": null
+    },
+    {
+      "id": "84a3bb3d-8de0-4276-bcb2-985b54e320f7",
+      "title": "Import data: support360_ticket_assignment",
+      "kind": "sample_data",
+      "status": "completed",
+      "description": "Fetch the data from the excel template",
+      "todos": [
+        {
+          "id": "import_support360_ticket_assignment",
+          "step": "sample_data",
+          "label": "Import file rows: support360_ticket_assignment",
+          "status": "skipped",
+          "error": "nothing imported",
+          "obj_name": "support360_ticket_assignment",
+          "obj_type": "T",
+          "phase_id": null,
+          "started_at": 1796903229.6594667,
+          "completed_at": 1796903268.491212
+        }
+      ],
+      "phases": [],
+      "profile_id": null,
+      "created_at": 1796903229.5432835,
+      "updated_at": 1796905381.9789124,
+      "depends_on": [],
+      "dependency_spec": {
+        "require_deployed": [
+          "support360_ticket_assignment"
+        ]
+      },
+      "run_scope": null
+    },
+    {
+      "id": "c6321562-28d5-44b8-9e3c-42580414dd2f",
+      "title": "Change",
+      "kind": "change",
+      "status": "completed",
+      "description": "How can we do that data entry if we have run time user ?",
+      "todos": [
+        {
+          "id": "change_turn",
+          "step": "change",
+          "label": "How can we do that data entry if we have run time user ?",
+          "status": "completed",
+          "error": null,
+          "obj_name": null,
+          "obj_type": null,
+          "phase_id": null,
+          "started_at": 1796905355.7591364,
+          "completed_at": 1796905359.9234
+        }
+      ],
+      "phases": [],
+      "profile_id": null,
+      "created_at": 1796905355.759132,
+      "updated_at": 1796905355.7591321,
+      "depends_on": [],
+      "dependency_spec": null,
+      "run_scope": null
+    },
+    {
+      "id": "eed02a03-467b-46c1-acd5-1fa560e93625",
+      "title": "Change",
+      "kind": "change",
+      "status": "completed",
+      "description": "How can we do that data entry if we have run time user ?",
+      "todos": [
+        {
+          "id": "change_turn",
+          "step": "change",
+          "label": "How can we do that data entry if we have run time user ?",
+          "status": "completed",
+          "error": null,
+          "obj_name": null,
+          "obj_type": null,
+          "phase_id": null,
+          "started_at": 1796905384.608253,
+          "completed_at": 1796905389.0608518
+        }
+      ],
+      "phases": [],
+      "profile_id": null,
+      "created_at": 1796905384.6082473,
+      "updated_at": 1796905384.6082475,
       "depends_on": [],
       "dependency_spec": null,
       "run_scope": null

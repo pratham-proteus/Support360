@@ -17,7 +17,7 @@
                 "col_type": "VARCHAR",
                 "heading": "Category Code",
                 "descr": "Primary key of the Category Master. System auto-generated when a new category is created \u2014 the Admin no longer types it in; it is shown read-only on the Add screen. Remains mandatory and NOT NULL internally, and must remain unique.",
-                "key": false,
+                "key": true,
                 "mandatory": false,
                 "validations": [
                   {
@@ -189,7 +189,7 @@
                 "table_display_name": "Category master (main table)",
                 "db_size": "36",
                 "width": 360,
-                "key": true,
+                "key": false,
                 "mandatory": false,
                 "format": "",
                 "default_function": "",

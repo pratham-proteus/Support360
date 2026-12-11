@@ -1,0 +1,35 @@
+{
+  "id": "d94d1a40-89f8-4b13-9cc1-964d00220811",
+  "project": "Support360",
+  "backend": "autoagent",
+  "title": "Change",
+  "kind": "change",
+  "status": "completed",
+  "description": "Can you fetch data from the excel template and add it in the rows of the transactions ?",
+  "created_at": 1796902857.010303,
+  "updated_at": 1796972819.318873,
+  "todos": [
+    {
+      "id": "change_turn",
+      "step": "change",
+      "label": "Can you fetch data from the excel template and add it in the rows of the transactions ?",
+      "status": "error",
+      "error": "Need the name of the target transaction.",
+      "obj_name": null,
+      "obj_type": null,
+      "phase_id": null,
+      "started_at": 1796902856.940373,
+      "completed_at": 1796902902.1711848
+    }
+  ],
+  "phases": [],
+  "originating_prompt": "Can you fetch data from the excel template and add it in the rows of the transactions ?",
+  "resume_ref": {
+    "session_id": "0c245745-bac1-4842-8cc8-633405d40775",
+    "plan_id": "d94d1a40-89f8-4b13-9cc1-964d00220811",
+    "scope": null
+  },
+  "depends_on": [],
+  "result_summary": "",
+  "awaiting_answer": false
+}

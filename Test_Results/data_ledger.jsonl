@@ -1,2 +1,10 @@
 {"event": "created", "at": "2026-11-17T10:45:46+00:00", "run_id": "unit-20261117-104546", "case": "unit:support360_ticket_assignment:action:Assign Agent", "obj": "support360_ticket_assignment", "txn_id": "UT-ASSIGN-1", "via": "unit"}
 {"event": "settled", "at": "2026-11-17T10:45:46+00:00", "run_id": "unit-20261117-104546", "obj": "support360_ticket_assignment", "txn_id": "UT-ASSIGN-1", "fingerprint": "3b61f29b7120ee31"}
+{"event": "created", "at": "2026-11-18T06:06:41+00:00", "run_id": "unit-20261118-060641", "case": "unit:support360_category_master:action:Deactivate", "obj": "support360_category_master", "txn_id": "06", "via": "unit"}
+{"event": "created", "at": "2026-11-18T06:06:41+00:00", "run_id": "unit-20261118-060641", "case": "unit:support360_category_master:action:Activate", "obj": "support360_category_master", "txn_id": "07", "via": "unit"}
+{"event": "settled", "at": "2026-11-18T06:06:41+00:00", "run_id": "unit-20261118-060641", "obj": "support360_category_master", "txn_id": "06", "fingerprint": "d6c3a3bc61d0bc4f"}
+{"event": "settled", "at": "2026-11-18T06:06:41+00:00", "run_id": "unit-20261118-060641", "obj": "support360_category_master", "txn_id": "07", "fingerprint": "fdcfc62f8834eb01"}
+{"event": "created", "at": "2026-11-18T06:06:45+00:00", "run_id": "unit-20261118-060645", "case": "unit:support360_category_master:action:Deactivate", "obj": "support360_category_master", "txn_id": "08", "via": "unit"}
+{"event": "created", "at": "2026-11-18T06:06:45+00:00", "run_id": "unit-20261118-060645", "case": "unit:support360_category_master:action:Activate", "obj": "support360_category_master", "txn_id": "09", "via": "unit"}
+{"event": "settled", "at": "2026-11-18T06:06:45+00:00", "run_id": "unit-20261118-060645", "obj": "support360_category_master", "txn_id": "08", "fingerprint": "dca555041da1445d"}
+{"event": "settled", "at": "2026-11-18T06:06:45+00:00", "run_id": "unit-20261118-060645", "obj": "support360_category_master", "txn_id": "09", "fingerprint": "7f6d367cf2060e6a"}

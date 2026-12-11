@@ -1,0 +1,35 @@
+{
+  "id": "84a3bb3d-8de0-4276-bcb2-985b54e320f7",
+  "project": "Support360",
+  "backend": "autoagent",
+  "title": "Import data: support360_ticket_assignment",
+  "kind": "sample_data",
+  "status": "completed",
+  "description": "Fetch the data from the excel template",
+  "created_at": 1796903229.6084092,
+  "updated_at": 1796972819.319357,
+  "todos": [
+    {
+      "id": "import_support360_ticket_assignment",
+      "step": "sample_data",
+      "label": "Import file rows: support360_ticket_assignment",
+      "status": "skipped",
+      "error": "nothing imported",
+      "obj_name": "support360_ticket_assignment",
+      "obj_type": "T",
+      "phase_id": null,
+      "started_at": 1796903229.6594667,
+      "completed_at": 1796903268.491212
+    }
+  ],
+  "phases": [],
+  "originating_prompt": "Fetch the data from the excel template",
+  "resume_ref": {
+    "session_id": "0c245745-bac1-4842-8cc8-633405d40775",
+    "plan_id": "84a3bb3d-8de0-4276-bcb2-985b54e320f7",
+    "scope": null
+  },
+  "depends_on": [],
+  "result_summary": "",
+  "awaiting_answer": false
+}
