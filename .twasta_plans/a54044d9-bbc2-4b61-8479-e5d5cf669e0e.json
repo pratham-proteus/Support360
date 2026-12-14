@@ -1,0 +1,35 @@
+{
+  "id": "a54044d9-bbc2-4b61-8479-e5d5cf669e0e",
+  "project": "Support360",
+  "backend": "autoagent",
+  "title": "Change",
+  "kind": "change",
+  "status": "completed",
+  "description": "make 'priority_name' in 'Create Ticket' transaction a dropdown. And add values as \"CRITICAL\", \"HIGH\" and \"LOW\".",
+  "created_at": 1797240572.245347,
+  "updated_at": 1797240673.9318972,
+  "todos": [
+    {
+      "id": "change_turn",
+      "step": "change",
+      "label": "make 'priority_name' in 'Create Ticket' transaction a dropdown. And add values as \"CRITICAL\", \"HIGH\" and \"LOW\".",
+      "status": "completed",
+      "error": null,
+      "obj_name": null,
+      "obj_type": null,
+      "phase_id": null,
+      "started_at": 1797240572.16536,
+      "completed_at": 1797240601.3740819
+    }
+  ],
+  "phases": [],
+  "originating_prompt": "make 'priority_name' in 'Create Ticket' transaction a dropdown. And add values as \"CRITICAL\", \"HIGH\" and \"LOW\".",
+  "resume_ref": {
+    "session_id": "ce044ac5-9736-4682-bf65-15e5823f5384",
+    "plan_id": "a54044d9-bbc2-4b61-8479-e5d5cf669e0e",
+    "scope": null
+  },
+  "depends_on": [],
+  "result_summary": "",
+  "awaiting_answer": false
+}

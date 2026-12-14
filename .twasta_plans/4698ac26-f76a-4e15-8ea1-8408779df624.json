@@ -1,0 +1,33 @@
+{
+  "id": "4698ac26-f76a-4e15-8ea1-8408779df624",
+  "project": "Support360",
+  "backend": "autoagent",
+  "title": "Change",
+  "kind": "change",
+  "status": "paused",
+  "description": "make 'priority_name' a dropdown. And add values as \"CRITICAL\", \"HIGH\" and \"LOW\".",
+  "created_at": 1797240543.2840445,
+  "updated_at": 1797240673.9314098,
+  "todos": [
+    {
+      "id": "change_turn",
+      "step": "change",
+      "label": "make 'priority_name' a dropdown. And add values as \"CRITICAL\", \"HIGH\" and \"LOW\".",
+      "status": "pending",
+      "error": null,
+      "obj_name": null,
+      "obj_type": null,
+      "phase_id": null
+    }
+  ],
+  "phases": [],
+  "originating_prompt": "make 'priority_name' a dropdown. And add values as \"CRITICAL\", \"HIGH\" and \"LOW\".",
+  "resume_ref": {
+    "session_id": "ce044ac5-9736-4682-bf65-15e5823f5384",
+    "plan_id": "4698ac26-f76a-4e15-8ea1-8408779df624",
+    "scope": null
+  },
+  "depends_on": [],
+  "result_summary": "",
+  "awaiting_answer": false
+}

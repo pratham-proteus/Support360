@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "id": "0c245745-bac1-4842-8cc8-633405d40775",
+  "id": "ce044ac5-9736-4682-bf65-15e5823f5384",
   "user_id": "60f25627-06b2-433d-8aec-656b3a45f6fc",
   "project": "Support360",
   "description": "Build a **General Help Desk application for enterprises**.\n\nThe system should have 3 roles: **Employee, Support Agent, and Admin**.\n\n\nCore features:\n\n* Employees can create support tickets with **title, description, category, priority, and attachment**.\n* Support Agents can **view, assign, update, comment on, and resolve tickets**.\n* Ticket status should follow: **Open \u2192 Assigned \u2192 In Progress \u2192 Resolved \u2192 Closed**.\n* Employees can view their tickets and track status.\n* Admin can manage **users, categories, priorities, and tickets**.\n* Provide **search, filtering, and dashboards** showing ticket count by status and priority.\n* Add proper **mandatory-field validation, error messages, and success messages**.\n* Store all ticket changes in an **activity/history log**.\n* Create a clean, simple, enterprise-style UI.\n\nMake the application fully functional with working **frontend, backend, database, authentication, validations, and workflows**.\n\n=== CONFIRMED SCOPE AND COMPLEXITY (user-approved \u2014 this OVERRIDES any conflicting inference from the brief) ===\n* Which functional areas should the Help Desk cover?\n  - Include: Ticket Creation & My Tickets; Agent Ticket Desk; Status Workflow & Rules; Admin Setup (Categories & Priorities); Search, Filters & Dashboards; Activity & History Log\n  - EXCLUDE (explicitly declined by the user \u2014 do NOT specify these): Email Notifications; Response Time Targets (SLA); Knowledge Base & Canned Replies\n* How complete should this first version be?\n  - Include: Standard\n* What should each role see when they log in?\n  - Include: Employee: my open tickets; Agent: my queue and workload; Admin: overall ticket health\n  - EXCLUDE (explicitly declined by the user \u2014 do NOT specify these): Agent performance comparison\n* How should a ticket move from Resolved to Closed?\n  - Include: Employee confirms\n* How should file attachments work on tickets?\n  - Include: Multiple files, any time\nWrite the specification to cover EXACTLY this confirmed scope at the confirmed complexity level: include every confirmed item, honour every added point, and do not add functional areas, activities or enterprise features beyond it.",
-  "active_plan_id": "7703dc8a-ed4f-4a86-8c1b-6cbac3c560d2",
+  "active_plan_id": "4698ac26-f76a-4e15-8ea1-8408779df624",
   "plans": [
     {
       "id": "21d36ada-ca73-42a8-93f4-dedb9eb591d0",
@@ -12246,7 +12246,7 @@
       "phases": [],
       "profile_id": null,
       "created_at": 1793782435.2955127,
-      "updated_at": 1796903212.1497467,
+      "updated_at": 1797240071.0071657,
       "depends_on": [],
       "dependency_spec": null,
       "run_scope": null
@@ -12671,6 +12671,116 @@
       "profile_id": null,
       "created_at": 1796905384.6082473,
       "updated_at": 1796905384.6082475,
+      "depends_on": [],
+      "dependency_spec": null,
+      "run_scope": null
+    },
+    {
+      "id": "f075d59c-5b03-4ca9-8249-acf440610015",
+      "title": "Change",
+      "kind": "change",
+      "status": "completed",
+      "description": "[The user currently has the \"Create Ticket\" screen open (object support360_create_ticket, type T). Resolve \"this\", \"this form/page/screen\", or \"here\" to this object unless they name a different one.]\n\nWhen I deploy the \"Create Ticket\" transaction, it shows 'Deployed with 1 warning(s)'. Find that warning, tell me in simple words what is causing it, and fix it. Don't just hide it. Keep the form fields, auto-assignment logic and ticket statuses working as they are now. Then redeploy and confirm that there are 0 warnings",
+      "todos": [
+        {
+          "id": "change_turn",
+          "step": "change",
+          "label": "When I deploy the \"Create Ticket\" transaction, it shows 'Deployed with 1 warning(s)'. Find that warning, tell me in simp",
+          "status": "completed",
+          "error": null,
+          "obj_name": null,
+          "obj_type": null,
+          "phase_id": null,
+          "started_at": 1797240075.4883225,
+          "completed_at": 1797240115.0086071
+        }
+      ],
+      "phases": [],
+      "profile_id": null,
+      "created_at": 1797240075.4883182,
+      "updated_at": 1797240332.0993032,
+      "depends_on": [],
+      "dependency_spec": null,
+      "run_scope": null
+    },
+    {
+      "id": "0b4d1760-f20c-4712-90de-0fff1de2a4a4",
+      "title": "Change",
+      "kind": "change",
+      "status": "completed",
+      "description": "[The user currently has the \"Ticket Assignment\" screen open (object support360_ticket_assignment, type T). Resolve \"this\", \"this form/page/screen\", or \"here\" to this object unless they name a different one.]\n\nWhen I deploy the \"Manage Ticket Assignment\" transaction, it shows 'Deployed with 1 warning(s)'. Find that warning, tell me in simple words what is causing it, and fix it. Don't just hide it. Keep the form fields, auto-assignment logic and ticket statuses working as they are now. Then redeploy and confirm that there are 0 warnings",
+      "todos": [
+        {
+          "id": "change_turn",
+          "step": "change",
+          "label": "When I deploy the \"Manage Ticket Assignment\" transaction, it shows 'Deployed with 1 warning(s)'. Find that warning, tell",
+          "status": "completed",
+          "error": null,
+          "obj_name": null,
+          "obj_type": null,
+          "phase_id": null,
+          "started_at": 1797240335.776589,
+          "completed_at": 1797240386.4614007
+        }
+      ],
+      "phases": [],
+      "profile_id": null,
+      "created_at": 1797240335.7765841,
+      "updated_at": 1797240539.42609,
+      "depends_on": [],
+      "dependency_spec": null,
+      "run_scope": null
+    },
+    {
+      "id": "4698ac26-f76a-4e15-8ea1-8408779df624",
+      "title": "Change",
+      "kind": "change",
+      "status": "paused",
+      "description": "make 'priority_name' a dropdown. And add values as \"CRITICAL\", \"HIGH\" and \"LOW\".",
+      "todos": [
+        {
+          "id": "change_turn",
+          "step": "change",
+          "label": "make 'priority_name' a dropdown. And add values as \"CRITICAL\", \"HIGH\" and \"LOW\".",
+          "status": "pending",
+          "error": null,
+          "obj_name": null,
+          "obj_type": null,
+          "phase_id": null
+        }
+      ],
+      "phases": [],
+      "profile_id": null,
+      "created_at": 1797240543.1991823,
+      "updated_at": 1797240568.8474336,
+      "depends_on": [],
+      "dependency_spec": null,
+      "run_scope": null
+    },
+    {
+      "id": "a54044d9-bbc2-4b61-8479-e5d5cf669e0e",
+      "title": "Change",
+      "kind": "change",
+      "status": "completed",
+      "description": "make 'priority_name' in 'Create Ticket' transaction a dropdown. And add values as \"CRITICAL\", \"HIGH\" and \"LOW\".",
+      "todos": [
+        {
+          "id": "change_turn",
+          "step": "change",
+          "label": "make 'priority_name' in 'Create Ticket' transaction a dropdown. And add values as \"CRITICAL\", \"HIGH\" and \"LOW\".",
+          "status": "completed",
+          "error": null,
+          "obj_name": null,
+          "obj_type": null,
+          "phase_id": null,
+          "started_at": 1797240572.16536,
+          "completed_at": 1797240601.3740819
+        }
+      ],
+      "phases": [],
+      "profile_id": null,
+      "created_at": 1797240572.1653533,
+      "updated_at": 1797240572.1653538,
       "depends_on": [],
       "dependency_spec": null,
       "run_scope": null

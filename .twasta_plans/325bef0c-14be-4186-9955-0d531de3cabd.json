@@ -7,7 +7,7 @@
   "status": "completed",
   "description": "Remove \"Manage All Tickets\" transaction from \"Admin Setup\" folder",
   "created_at": 1789620622.998958,
-  "updated_at": 1796972819.265045,
+  "updated_at": 1797240673.866665,
   "todos": [
     {
       "id": "frs",
@@ -343,7 +343,7 @@
   ],
   "originating_prompt": "Remove \"Manage All Tickets\" transaction from \"Admin Setup\" folder",
   "resume_ref": {
-    "session_id": "0c245745-bac1-4842-8cc8-633405d40775",
+    "session_id": "ce044ac5-9736-4682-bf65-15e5823f5384",
     "plan_id": "325bef0c-14be-4186-9955-0d531de3cabd",
     "scope": "phase"
   },

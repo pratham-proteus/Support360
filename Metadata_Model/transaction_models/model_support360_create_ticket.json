@@ -113,7 +113,7 @@
                 "hidden": false,
                 "protect": false,
                 "key": false,
-                "db_size": "50",
+                "db_size": "100",
                 "width": 500,
                 "x": "40",
                 "y": "40",
@@ -220,31 +220,8 @@
                 "group_name": "Basic",
                 "col_type": "VARCHAR",
                 "heading": "Priority Name",
-                "descr": "Priority name, picked from the active Priority master",
+                "descr": "Priority of the ticket, selected from a fixed list",
                 "protect": false,
-                "lookup": "SUPPORT360_PRIORITY_MASTER(PRIORITY_NAME, PRIORITY_NAME)",
-                "lookup_filter": "IS_ACTIVE = 'Y'",
-                "validations": [
-                  {
-                    "type": "builtin",
-                    "name": "Priority must be active",
-                    "error_code": "PRI_NOT_ACTIVE",
-                    "message": "Priority is not valid or inactive.",
-                    "builtin": {
-                      "kind": "must_exist_in_master",
-                      "table": "SUPPORT360_PRIORITY_MASTER",
-                      "match_column": "PRIORITY_NAME",
-                      "conditions": [
-                        {
-                          "column": "IS_ACTIVE",
-                          "op": "=",
-                          "source": "const",
-                          "value": "Y"
-                        }
-                      ]
-                    }
-                  }
-                ],
                 "x": "60",
                 "y": "60",
                 "col_id": "6",
@@ -258,7 +235,23 @@
                 "default_function": "",
                 "default_value": "",
                 "expression": "",
-                "edit_mask": "",
+                "edit_mask": {
+                  "mask": "ddlb",
+                  "values": [
+                    {
+                      "data": "CRITICAL",
+                      "display": "CRITICAL"
+                    },
+                    {
+                      "data": "HIGH",
+                      "display": "HIGH"
+                    },
+                    {
+                      "data": "LOW",
+                      "display": "LOW"
+                    }
+                  ]
+                },
                 "item_change": {
                   "mode": "rule",
                   "fill": [
@@ -853,7 +846,7 @@
     "unit_test": {
       "sample": {
         "category_name": "@lookup",
-        "priority_name": "@lookup",
+        "priority_name": "HIGH",
         "category_code": "HW",
         "priority_code": "P1"
       },

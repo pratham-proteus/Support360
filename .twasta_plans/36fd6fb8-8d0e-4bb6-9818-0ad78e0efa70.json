@@ -7,7 +7,7 @@
   "status": "completed",
   "description": "[The user currently has the \"Resolved Tickets\" screen open (object support360_resolved_tickets, type T). Resolve \"this\", \"this form/page/screen\", or \"here\" to this object unless they name a different one.]\n\nDelete \"Resolved Tickets\" transaction",
   "created_at": 1789729344.3517046,
-  "updated_at": 1796972819.267847,
+  "updated_at": 1797240673.8694477,
   "todos": [
     {
       "id": "frs",
@@ -336,7 +336,7 @@
   ],
   "originating_prompt": "[The user currently has the \"Resolved Tickets\" screen open (object support360_resolved_tickets, type T). Resolve \"this\", \"this form/page/screen\", or \"here\" to this object unless they name a different one.]\n\nDelete \"Resolved Tickets\" transaction",
   "resume_ref": {
-    "session_id": "0c245745-bac1-4842-8cc8-633405d40775",
+    "session_id": "ce044ac5-9736-4682-bf65-15e5823f5384",
     "plan_id": "36fd6fb8-8d0e-4bb6-9818-0ad78e0efa70",
     "scope": "phase"
   },

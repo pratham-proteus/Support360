@@ -1,0 +1,82 @@
+{
+  "report": {
+    "ok": true,
+    "summary": "PASS",
+    "project": "Support360",
+    "obj_name": "support360_create_ticket",
+    "passed": 6,
+    "failed": 0,
+    "steps": [
+      {
+        "name": "deploy schema",
+        "status": "PASS",
+        "issue": null,
+        "detail": "schema=twasta",
+        "check": "record"
+      },
+      {
+        "name": "fixture warning",
+        "status": "SKIP",
+        "issue": null,
+        "detail": "unit_test.sample 'category_name': @lookup found no master row — left unset",
+        "check": "record"
+      },
+      {
+        "name": "add record",
+        "status": "PASS",
+        "issue": null,
+        "detail": "txn_id=1",
+        "check": "record"
+      },
+      {
+        "name": "list records",
+        "status": "PASS",
+        "issue": null,
+        "detail": "1 row(s)",
+        "check": "record"
+      },
+      {
+        "name": "load record",
+        "status": "PASS",
+        "issue": null,
+        "detail": null,
+        "check": "record"
+      },
+      {
+        "name": "edit record",
+        "status": "PASS",
+        "issue": null,
+        "detail": "changed title",
+        "check": "record"
+      },
+      {
+        "name": "delete record",
+        "status": "PASS",
+        "issue": null,
+        "detail": "deleted=1",
+        "check": "record"
+      }
+    ],
+    "checks": [
+      {
+        "id": "record",
+        "kind": "record",
+        "name": "",
+        "label": "Add, list, open, edit and delete a record",
+        "steps": 7,
+        "status": "passed",
+        "first_failure": null
+      }
+    ],
+    "cleanup": {
+      "deleted": [],
+      "kept": [],
+      "failed": []
+    },
+    "first_failure": null,
+    "emitted_events": []
+  },
+  "at": "2026-12-14T09:29:55+00:00",
+  "by": "pratham.dukhande@twasta.ai",
+  "via": "Ask-AI"
+}

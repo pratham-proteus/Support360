@@ -406,7 +406,7 @@
                 "col_id": "10",
                 "table_name": "SUPPORT360_TICKET",
                 "table_display_name": "Support ticket main table",
-                "db_size": "20",
+                "db_size": "100",
                 "width": 200,
                 "key": false,
                 "mandatory": false,

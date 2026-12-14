@@ -1,0 +1,35 @@
+{
+  "id": "f075d59c-5b03-4ca9-8249-acf440610015",
+  "project": "Support360",
+  "backend": "autoagent",
+  "title": "Change",
+  "kind": "change",
+  "status": "completed",
+  "description": "[The user currently has the \"Create Ticket\" screen open (object support360_create_ticket, type T). Resolve \"this\", \"this form/page/screen\", or \"here\" to this object unless they name a different one.]\n\nWhen I deploy the \"Create Ticket\" transaction, it shows 'Deployed with 1 warning(s)'. Find that warning, tell me in simple words what is causing it, and fix it. Don't just hide it. Keep the form fields, auto-assignment logic and ticket statuses working as they are now. Then redeploy and confirm that there are 0 warnings",
+  "created_at": 1797240075.5780394,
+  "updated_at": 1797240673.9302988,
+  "todos": [
+    {
+      "id": "change_turn",
+      "step": "change",
+      "label": "When I deploy the \"Create Ticket\" transaction, it shows 'Deployed with 1 warning(s)'. Find that warning, tell me in simp",
+      "status": "completed",
+      "error": null,
+      "obj_name": null,
+      "obj_type": null,
+      "phase_id": null,
+      "started_at": 1797240075.4883225,
+      "completed_at": 1797240115.0086071
+    }
+  ],
+  "phases": [],
+  "originating_prompt": "[The user currently has the \"Create Ticket\" screen open (object support360_create_ticket, type T). Resolve \"this\", \"this form/page/screen\", or \"here\" to this object unless they name a different one.]\n\nWhen I deploy the \"Create Ticket\" transaction, it shows 'Deployed with 1 warning(s)'. Find that warning, tell me in simple words what is causing it, and fix it. Don't just hide it. Keep the form fields, auto-assignment logic and ticket statuses working as they are now. Then redeploy and confirm that there are 0 warnings",
+  "resume_ref": {
+    "session_id": "ce044ac5-9736-4682-bf65-15e5823f5384",
+    "plan_id": "f075d59c-5b03-4ca9-8249-acf440610015",
+    "scope": null
+  },
+  "depends_on": [],
+  "result_summary": "",
+  "awaiting_answer": false
+}

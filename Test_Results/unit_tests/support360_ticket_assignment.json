@@ -1,11 +1,11 @@
 {
   "report": {
-    "ok": true,
-    "summary": "PASS",
+    "ok": false,
+    "summary": "FAIL",
     "project": "Support360",
     "obj_name": "support360_ticket_assignment",
-    "passed": 5,
-    "failed": 0,
+    "passed": 2,
+    "failed": 1,
     "steps": [
       {
         "name": "deploy schema",
@@ -18,7 +18,7 @@
         "name": "list records",
         "status": "PASS",
         "issue": null,
-        "detail": "1 row(s)",
+        "detail": "0 row(s)",
         "check": "record"
       },
       {
@@ -30,23 +30,21 @@
       },
       {
         "name": "action 'Assign Agent': add a record it accepts",
-        "status": "PASS",
-        "issue": null,
-        "detail": "txn_id=UT-ASSIGN-1",
-        "check": "action:Assign Agent"
-      },
-      {
-        "name": "action 'Assign Agent': run",
-        "status": "PASS",
-        "issue": null,
-        "detail": "Ticket UT-ASSIGN-1 still pending: no active agent matches category ",
-        "check": "action:Assign Agent"
-      },
-      {
-        "name": "action 'Assign Agent': keep the test record",
-        "status": "PASS",
-        "issue": null,
-        "detail": "kept UT-ASSIGN-1 as test data — the button may have written records that point at it; clean it under Testing → Test data",
+        "status": "FAIL",
+        "issue": {
+          "code": "VALIDATION_FAILED",
+          "message": "1 validation error(s): description: Description is required.",
+          "field_errors": [
+            {
+              "field": "description",
+              "message": "Description is required.",
+              "rule": "integrity",
+              "code": null,
+              "severity": "E"
+            }
+          ]
+        },
+        "detail": null,
         "check": "action:Assign Agent"
       }
     ],
@@ -65,22 +63,46 @@
         "kind": "action",
         "name": "Assign Agent",
         "label": "Action 'Assign Agent'",
-        "steps": 3,
-        "status": "passed",
-        "first_failure": null
+        "steps": 1,
+        "status": "failed",
+        "first_failure": {
+          "step": "action 'Assign Agent': add a record it accepts",
+          "code": "VALIDATION_FAILED",
+          "message": "1 validation error(s): description: Description is required.",
+          "field_errors": [
+            {
+              "field": "description",
+              "message": "Description is required.",
+              "rule": "integrity",
+              "code": null,
+              "severity": "E"
+            }
+          ]
+        }
       }
     ],
-    "first_failure": null,
-    "emitted_events": [],
-    "kept_records": [
-      {
-        "obj": "support360_ticket_assignment",
-        "txn_id": "UT-ASSIGN-1",
-        "check": "action:Assign Agent"
-      }
-    ]
+    "cleanup": {
+      "deleted": [],
+      "kept": [],
+      "failed": []
+    },
+    "first_failure": {
+      "step": "action 'Assign Agent': add a record it accepts",
+      "code": "VALIDATION_FAILED",
+      "message": "1 validation error(s): description: Description is required.",
+      "field_errors": [
+        {
+          "field": "description",
+          "message": "Description is required.",
+          "rule": "integrity",
+          "code": null,
+          "severity": "E"
+        }
+      ]
+    },
+    "emitted_events": []
   },
-  "at": "2026-11-17T10:45:46+00:00",
-  "by": "pratham.dukhande@proteustech.in",
+  "at": "2026-12-14T09:26:14+00:00",
+  "by": "pratham.dukhande@twasta.ai",
   "via": "Ask-AI"
 }

@@ -357,7 +357,7 @@
     {
       "column_name": "CATEGORY",
       "data_type": "VARCHAR",
-      "size": "50",
+      "size": "100",
       "key": false,
       "description": "Category of the issue or request, selected from a fixed list",
       "sequence": 4,
